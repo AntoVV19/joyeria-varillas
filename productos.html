@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Colección Completa | Joyería Varillas Chiclayo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="top-bar text-center">
+        Chiclayo • Envíos asegurados en toda la región Lambayeque y Perú
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-custom mb-5">
+        <div class="container">
+            <a class="navbar-brand text-center text-lg-left" href="index.html">
+                Varillas
+                <small>Alta Joyería • Chiclayo</small>
+            </a>
+            <div class="navbar-nav ml-auto flex-row">
+                <a class="nav-item nav-link" href="index.html">Inicio</a>
+                <a class="nav-item nav-link active" href="productos.html">Colección</a>
+                <a class="nav-item nav-link" href="contacto.html">Boutique</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="text-center mb-4">
+            <span class="hero-etiqueta">Catálogo Exclusivo</span>
+            <h2 class="mt-1" style="font-size: 2.5rem;">Colección Completa</h2>
+            
+            <!-- Filtros por categoría -->
+            <div class="mt-4 d-flex flex-wrap justify-content-center" style="gap: 8px;">
+                <button class="btn btn-varillas-outline activo" onclick="filtrarJoyas('todos', this)">Todas las piezas</button>
+                <button class="btn btn-varillas-outline" onclick="filtrarJoyas('anillos', this)">Anillos</button>
+                <button class="btn btn-varillas-outline" onclick="filtrarJoyas('collares', this)">Collares</button>
+                <button class="btn btn-varillas-outline" onclick="filtrarJoyas('aretes', this)">Aretes</button>
+                <button class="btn btn-varillas-outline" onclick="filtrarJoyas('pulseras', this)">Pulseras</button>
+            </div>
+        </div>
+
+        <div class="row mt-5">
+            <!-- Vitrina de Joyas -->
+            <main id="items" class="col-lg-8 row"></main>
+            
+            <!-- Bolsita de Compras -->
+            <aside class="col-lg-4 mt-4 mt-lg-0">
+                <div class="carrito-box">
+                    <h3 class="mb-1">Bolsita de Compra</h3>
+                    <p class="text-muted small mb-3">Incluye estuche de terciopelo y certificado.</p>
+                    <ul id="carrito" class="list-group list-group-flush mb-3"></ul>
+                    <hr>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <span class="text-uppercase small font-weight-bold">Total a pagar:</span>
+                        <span class="h5 mb-0 precio-joya">S/ <span id="total">0.00</span></span>
+                    </div>
+                    <button id="boton-comprar" class="btn btn-varillas btn-block mb-2">Finalizar Compra</button>
+                    <button id="boton-vaciar" class="btn btn-varillas-outline btn-block">Limpiar selección</button>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <footer class="text-center py-5 mt-5">
+        <div class="container">
+            <h4 class="mb-1" style="letter-spacing: 3px; text-transform: uppercase;">Joyería Varillas</h4>
+            <p class="mb-2">Calle Elías Aguirre 745 • Centro Histórico de Chiclayo</p>
+            <small>Teléfono de contacto: (074) 234-890 / +51 979 456 123 • ventas@joyeriavarillas.pe</small>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

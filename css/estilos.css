@@ -1,0 +1,280 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap');
+
+:root {
+    --bg-marfil: #FAF9F6;
+    --blanco: #FFFFFF;
+    --carbon: #1C1B1A;
+    --gris-editorial: #6E6A66;
+    --oro-viejo: #A68358;
+    --oro-hover: #8C6B43;
+    --linea-fina: #E6E1DA;
+}
+
+body {
+    background-color: var(--bg-marfil);
+    color: var(--carbon);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    letter-spacing: 0.2px;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+}
+
+/* Barra superior editorial */
+.top-bar {
+    background-color: var(--carbon);
+    color: #EAE6DF;
+    font-size: 0.72rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 0.5rem 0;
+}
+
+/* Navegación minimalista */
+.navbar-custom {
+    background-color: var(--blanco);
+    border-bottom: 1px solid var(--linea-fina);
+    padding: 1.2rem 0;
+}
+
+.navbar-brand {
+    font-size: 2rem;
+    color: var(--carbon) !important;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.navbar-brand small {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.62rem;
+    letter-spacing: 4px;
+    color: var(--oro-viejo);
+    margin-top: -6px;
+}
+
+.nav-link {
+    color: var(--carbon) !important;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-left: 22px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid transparent;
+    transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--oro-viejo) !important;
+    border-bottom: 1px solid var(--oro-viejo);
+}
+
+/* Hero Editorial */
+.hero-editorial {
+    background-color: var(--blanco);
+    border: 1px solid var(--linea-fina);
+    overflow: hidden;
+}
+
+.hero-texto {
+    padding: 4rem 3.5rem;
+}
+
+.hero-etiqueta {
+    color: var(--oro-viejo);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 500;
+}
+
+.hero-editorial h1 {
+    font-size: 3.1rem;
+    line-height: 1.12;
+    margin: 1rem 0 1.2rem;
+}
+
+.hero-img-col {
+    min-height: 430px;
+    background-color: var(--blanco);
+    background-image: url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1000&q=85');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* Botones de lujo sobrio */
+.btn-varillas {
+    background-color: var(--carbon);
+    color: var(--blanco);
+    border: 1px solid var(--carbon);
+    border-radius: 0;
+    padding: 0.7rem 1.8rem;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-varillas:hover {
+    background-color: var(--oro-viejo);
+    border-color: var(--oro-viejo);
+    color: var(--blanco);
+}
+
+.btn-varillas-outline {
+    background-color: transparent;
+    color: var(--carbon);
+    border: 1px solid var(--linea-fina);
+    border-radius: 0;
+    padding: 0.45rem 1.1rem;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.btn-varillas-outline:hover, .btn-varillas-outline.activo {
+    border-color: var(--carbon);
+    background-color: var(--carbon);
+    color: var(--blanco);
+}
+
+/* Tarjetas de Joyería estilo Vitrina (sin recortes ni zoom) */
+.card-joya {
+    background-color: var(--blanco);
+    border: 1px solid var(--linea-fina);
+    border-radius: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-joya:hover {
+    border-color: var(--oro-viejo);
+    box-shadow: 0 14px 30px rgba(28, 27, 26, 0.06);
+}
+
+.img-wrapper {
+    position: relative;
+    overflow: hidden;
+    background-color: var(--blanco);
+    height: 260px;
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid var(--linea-fina);
+}
+
+.img-wrapper img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+.badge-coleccion {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: var(--bg-marfil);
+    border: 1px solid var(--linea-fina);
+    color: var(--carbon);
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    padding: 4px 10px;
+    z-index: 2;
+}
+
+.card-joya .card-body {
+    padding: 1.4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.titulo-joya {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.38rem;
+    font-weight: 600;
+    color: var(--carbon);
+    margin-bottom: 0.35rem;
+}
+
+.material-joya {
+    font-size: 0.78rem;
+    color: var(--gris-editorial);
+    margin-bottom: 0.9rem;
+}
+
+.precio-joya {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--oro-viejo);
+    letter-spacing: 0.5px;
+}
+
+/* Carrito Lateral */
+.carrito-box {
+    background-color: var(--blanco);
+    border: 1px solid var(--linea-fina);
+    padding: 1.8rem;
+    position: sticky;
+    top: 24px;
+}
+
+.carrito-box h3 {
+    font-size: 1.6rem;
+    letter-spacing: 0.5px;
+}
+
+.list-group-item {
+    border-color: var(--linea-fina);
+    background-color: transparent;
+    font-size: 0.85rem;
+}
+
+/* Modal de Compra Directa en Web */
+.modal-checkout-backdrop {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(28, 27, 26, 0.65);
+    z-index: 1050;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+}
+
+.modal-checkout-backdrop.abierto {
+    display: flex;
+}
+
+.modal-checkout-card {
+    background-color: var(--blanco);
+    border: 1px solid var(--linea-fina);
+    max-width: 520px;
+    width: 100%;
+    padding: 2rem;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+/* Footer */
+footer {
+    background-color: var(--blanco);
+    border-top: 1px solid var(--linea-fina);
+    color: var(--gris-editorial);
+    font-size: 0.82rem;
+}
