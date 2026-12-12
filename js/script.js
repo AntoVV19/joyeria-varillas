@@ -122,7 +122,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     ];
 
-  let carrito = JSON.parse(localStorage.getItem('carritoVarillas')) || [];
+ let carrito = JSON.parse(localStorage.getItem('carritoVarillas')) || [];
     const DOMitems = document.querySelector('#items');
     const DOMcarrito = document.querySelector('#carrito');
     const DOMtotal = document.querySelector('#total');
@@ -130,8 +130,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const DOMbotonComprar = document.querySelector('#boton-comprar');
     const DOMtablaCaracteristicas = document.querySelector('#tabla-caracteristicas');
 
-    // Llenar tabla en caracteristicas.html si estamos en esa página
+    // Llenar tabla en caracteristicas.html
     if (DOMtablaCaracteristicas) {
+        DOMtablaCaracteristicas.innerHTML = '';
         baseDeDatos.forEach((joya) => {
             const fila = document.createElement('tr');
             fila.innerHTML = `
@@ -146,7 +147,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Inyectar ventana de compra directa y ficha técnica en la web
+    // Ventana de compra directa y ficha técnica en la web
     const modalHTML = `
         <div id="modalCheckout" class="modal-checkout-backdrop">
             <div class="modal-checkout-card">
@@ -257,7 +258,6 @@ document.addEventListener('DOMContentLoaded', () => {
         modalFicha.classList.add('abierto');
     };
 
-    // En index.html mostramos 6 piezas icónicas; en productos.html mostramos las 12
     const esPaginaInicio = window.location.pathname.endsWith('index.html') || window.location.pathname.endsWith('/') || window.location.pathname === '';
     const listaInicial = esPaginaInicio ? baseDeDatos.slice(0, 6) : baseDeDatos;
 
@@ -378,7 +378,6 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Abrir formulario de compra directa en la web
     if (DOMbotonComprar) {
         DOMbotonComprar.addEventListener('click', () => {
             if (carrito.length === 0) {
@@ -401,7 +400,6 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Confirmar orden directamente en la web
     formCompraWeb.addEventListener('submit', (e) => {
         e.preventDefault();
         const nombre = document.getElementById('clienteNombre').value;
