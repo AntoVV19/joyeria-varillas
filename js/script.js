@@ -1,14 +1,16 @@
 document.addEventListener('DOMContentLoaded', () => {
-    // Catálogo Editorial Joyería Varillas - Chiclayo (12 piezas verificadas foto por foto)
     const baseDeDatos = [
         {
             id: 1,
-            nombre: 'Anillo Solitario Luz ',
+            nombre: 'Anillo Solitario Luz',
             descripcion: 'Anillo en oro blanco 18k con brillante central corte redondo',
             coleccion: 'Compromiso',
             precio: 1250.00,
             categoria: 'anillos',
-            // Foto: Anillo solitario de compromiso
+            material: 'Oro Blanco 18k (750)',
+            gema: 'Brillante natural 0.25 ct corte redondo',
+            medidas: 'Peso: 3.2 g • Tallas 5 a 9',
+            cierre: 'Engaste en 4 uñas de alta seguridad',
             imagen: 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=700&q=85'
         },
         {
@@ -18,7 +20,10 @@ document.addEventListener('DOMContentLoaded', () => {
             coleccion: 'Clásicos',
             precio: 420.00,
             categoria: 'collares',
-            // Foto: Collar dorado delicado con dije
+            material: 'Oro Amarillo 18k',
+            gema: 'Perla cultivada de agua dulce (8 mm)',
+            medidas: 'Largo: 45 cm • Peso: 2.4 g',
+            cierre: 'Broche reasa reforzado',
             imagen: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=85'
         },
         {
@@ -28,7 +33,10 @@ document.addEventListener('DOMContentLoaded', () => {
             coleccion: 'Esencia',
             precio: 340.00,
             categoria: 'aretes',
-            // Foto: Par de aretes tipo argolla dorados
+            material: 'Oro Rosado 18k hipoalergénico',
+            gema: 'Pulido espejo sin piedras',
+            medidas: 'Diámetro: 18 mm • Peso: 2.1 g',
+            cierre: 'Bisagra oculta clic seguro',
             imagen: 'https://images.unsplash.com/photo-1629224316810-9d8805b95e76?auto=format&fit=crop&w=700&q=85'
         },
         {
@@ -38,7 +46,10 @@ document.addEventListener('DOMContentLoaded', () => {
             coleccion: 'Gala',
             precio: 490.00,
             categoria: 'pulseras',
-            // Foto: Pulsera rígida/tenis engastada
+            material: 'Plata 925 con baño de Oro Rosado 18k',
+            gema: 'Circonias suizas talla brillante AAA',
+            medidas: 'Largo: 17.5 cm • Peso: 6.8 g',
+            cierre: 'Broche de cajón con doble seguro',
             imagen: 'https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=700&q=85'
         },
         {
@@ -48,7 +59,10 @@ document.addEventListener('DOMContentLoaded', () => {
             coleccion: 'Nueva Colección',
             precio: 580.00,
             categoria: 'collares',
-            // Foto: Collar de cadenas doradas en capas
+            material: 'Oro Amarillo 18k',
+            gema: 'Eslabones diamantados reflectantes',
+            medidas: 'Doble nivel: 40 cm y 45 cm • 3.5 g',
+            cierre: 'Mosquetón con extensión de 3 cm',
             imagen: 'https://images.unsplash.com/photo-1635767798638-3e25273a8236?auto=format&fit=crop&w=700&q=85'
         },
         {
@@ -58,7 +72,10 @@ document.addEventListener('DOMContentLoaded', () => {
             coleccion: 'Gala',
             precio: 610.00,
             categoria: 'aretes',
-            // Foto: Par de aretes colgantes con piedra azul
+            material: 'Plata 925 bañada en Rodio blanco',
+            gema: 'Zafiro azul lab-grown y halo de circonias',
+            medidas: 'Alto: 22 mm • Peso: 4.0 g el par',
+            cierre: 'Poste con mariposa de presión',
             imagen: 'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=700&q=85'
         },
         {
@@ -68,17 +85,23 @@ document.addEventListener('DOMContentLoaded', () => {
             coleccion: 'Eternidad',
             precio: 890.00,
             categoria: 'anillos',
-            // Foto: Anillo de oro con diamantes
+            material: 'Oro Amarillo 18k',
+            gema: '11 brillantes en engaste carril',
+            medidas: 'Ancho: 2.5 mm • Peso: 2.9 g',
+            cierre: 'Aro continuo ergonómico',
             imagen: 'https://images.unsplash.com/photo-1603561591411-07134e71a2a9?auto=format&fit=crop&w=700&q=85'
         },
         {
             id: 8,
-            nombre: 'Brazalete  Doré',
+            nombre: 'Brazalete Doré',
             descripcion: 'Brazalete rígido en oro 18k laminado de acabado espejo',
             coleccion: 'Esencia',
             precio: 375.00,
             categoria: 'pulseras',
-            // Foto: Brazalete dorado rígido
+            material: 'Acero quirúrgico laminado en Oro 18k',
+            gema: 'Acabado liso resistente al agua',
+            medidas: 'Contorno interno: 60 x 50 mm • 11.2 g',
+            cierre: 'Apertura lateral articulada',
             imagen: 'https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=700&q=85'
         },
         {
@@ -88,7 +111,10 @@ document.addEventListener('DOMContentLoaded', () => {
             coleccion: 'Alta Joyería',
             precio: 1480.00,
             categoria: 'anillos',
-            // Foto: Anillo de oro con piedra preciosa
+            material: 'Oro Amarillo 18k',
+            gema: 'Esmeralda natural talla ovalada (0.60 ct)',
+            medidas: 'Peso: 3.6 g • Tallas 5 a 9',
+            cierre: 'Bisel protector artesanal',
             imagen: 'https://images.unsplash.com/photo-1589674781759-c21c37956a44?auto=format&fit=crop&w=700&q=85'
         },
         {
@@ -98,17 +124,23 @@ document.addEventListener('DOMContentLoaded', () => {
             coleccion: 'Herencia',
             precio: 530.00,
             categoria: 'collares',
-            // Foto: Collar de perlas en estuche
+            material: 'Hilo de seda anudado y Plata 925',
+            gema: 'Perlas cultivadas seleccionadas (7-7.5 mm)',
+            medidas: 'Largo princesa: 45 cm • Peso: 24 g',
+            cierre: 'Broche clásico de seguridad en plata',
             imagen: 'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=700&q=85'
         },
         {
             id: 11,
             nombre: 'Aretes Espiral de Oro',
-            descripcion: 'Par de aretes elegantes en oro 18k con perla natural',
+            descripcion: 'Par de aretes elegantes en oro 18k con diseño escultórico',
             coleccion: 'Clásicos',
             precio: 295.00,
             categoria: 'aretes',
-            // Foto: Par de aretes de perlas y oro
+            material: 'Oro Amarillo 18k',
+            gema: 'Pulido brillante artesanal',
+            medidas: 'Alto: 16 mm • Peso: 1.9 g el par',
+            cierre: 'Tuerca de rosca segura para dama',
             imagen: 'https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=700&q=85'
         },
         {
@@ -118,11 +150,15 @@ document.addEventListener('DOMContentLoaded', () => {
             coleccion: 'Nueva Colección',
             precio: 320.00,
             categoria: 'pulseras',
+            material: 'Oro Amarillo 18k',
+            gema: 'Punto de luz central engastado',
+            medidas: 'Largo ajustable: 16.5 a 19 cm • 1.9 g',
+            cierre: 'Broche mosquetón en oro 18k',
             imagen: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><rect width='400' height='300' fill='%23ffffff'/><defs><linearGradient id='oro' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' stop-color='%23f6e2b3'/><stop offset='50%' stop-color='%23c89d54'/><stop offset='100%' stop-color='%23996e2c'/></linearGradient></defs><ellipse cx='200' cy='155' rx='115' ry='68' fill='none' stroke='url(%23oro)' stroke-width='6'/><ellipse cx='200' cy='155' rx='115' ry='68' fill='none' stroke='%23fff8e7' stroke-width='1.5' stroke-dasharray='8 6'/><circle cx='200' cy='223' r='8' fill='url(%23oro)'/><circle cx='200' cy='223' r='3.5' fill='%23ffffff'/><circle cx='165' cy='218' r='4.5' fill='url(%23oro)'/><circle cx='235' cy='218' r='4.5' fill='url(%23oro)'/><path d='M193 87 L207 87 L204 94 L196 94 Z' fill='url(%23oro)'/></svg>"
         }
     ];
 
- let carrito = JSON.parse(localStorage.getItem('carritoVarillas')) || [];
+    let carrito = JSON.parse(localStorage.getItem('carritoVarillas')) || [];
     const DOMitems = document.querySelector('#items');
     const DOMcarrito = document.querySelector('#carrito');
     const DOMtotal = document.querySelector('#total');
@@ -130,7 +166,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const DOMbotonComprar = document.querySelector('#boton-comprar');
     const DOMtablaCaracteristicas = document.querySelector('#tabla-caracteristicas');
 
-    // Llenar tabla en caracteristicas.html
     if (DOMtablaCaracteristicas) {
         DOMtablaCaracteristicas.innerHTML = '';
         baseDeDatos.forEach((joya) => {
@@ -147,7 +182,6 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Ventana de compra directa y ficha técnica en la web
     const modalHTML = `
         <div id="modalCheckout" class="modal-checkout-backdrop">
             <div class="modal-checkout-card">

@@ -242,7 +242,7 @@ h1, h2, h3, h4, .navbar-brand {
     font-size: 0.85rem;
 }
 
-/* Modal de Compra Directa en Web */
+/* Modal de Compra Directa y Ficha Técnica */
 .modal-checkout-backdrop {
     display: none;
     position: fixed;
